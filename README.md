@@ -20,4 +20,4 @@ I’m working towards a career in **VLSI / RTL design** and **embedded systems**
 - First Prize, National Technology Day Celebration 2026 (Seriplane silk defect detection)
 
 ## 📫 Contact
-darshanm.ec24@rvce.edu.in
+darshan7892m@gmail.com
