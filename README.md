@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I’m Darshan M 👋
 
-<!--
-**Darshan789215/Darshan789215** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electronics & Communication Engineering undergraduate (2024–28)** at RV College of Engineering, Bengaluru.
+I’m working towards a career in **VLSI / RTL design** and **embedded systems**.
 
-Here are some ideas to get you started:
+## 🚀 Featured projects
+| Project | What it does | Tech |
+|---|---|---|
+| [Adaptive Noise Cancellation](https://github.com/Darshan789215/NLMS) | Real-time NLMS noise cancellation on a microcontroller | STM32F407, CMSIS-DSP, C, Python |
+| [Seriplane Test System](https://github.com/Darshan789215/CSB_D) | Silk yarn quality inspection with computer vision (Central Silk Board project) | Jetson, OpenCV, Flask, Python |
+| [FraudShield Z](https://github.com/Darshan789215/fraudshield-z) | Explainable fraud-detection ML workbench | JavaScript, Node.js |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **Digital design:** Verilog, Vivado, Cadence tools
+- **Embedded:** C, STM32 (HAL / bare-metal), CMSIS-DSP, ESP32
+- **Hardware:** KiCad PCB design, PYNQ-Z2
+- **Software:** Python, Flask
+
+## 🏆 Achievement
+- First Prize, National Technology Day Celebration 2026 (Seriplane silk defect detection)
+
+## 📫 Contact
+darshanm.ec24@rvce.edu.in
