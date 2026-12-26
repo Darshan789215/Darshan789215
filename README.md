@@ -8,7 +8,6 @@ I’m working towards a career in **VLSI / RTL design** and **embedded systems**
 |---|---|---|
 | [Segmented Coarse–Fine DTC](https://github.com/Darshan789215/Segmented-DTC-) | 10-bit digital-to-time converter with glitch-free updates and element rotation, taken from schematic to layout and post-layout simulation | Cadence Virtuoso, Spectre, Assura, 90 nm CMOS |
 | [Adaptive Noise Cancellation](https://github.com/Darshan789215/NLMS) | Real-time NLMS noise cancellation on a microcontroller | STM32F407, CMSIS-DSP, C, Python |
-| Seriplane Test System | Silk yarn quality inspection with computer vision (Central Silk Board project) | Jetson, OpenCV, Flask, Python |
 | [FraudShield Z](https://github.com/Darshan789215/fraudshield-z) | Explainable fraud-detection ML workbench | JavaScript, Node.js |
 
 ## 🛠️ Skills
